@@ -1,0 +1,1989 @@
+{
+  "golden_version": "golden_v1",
+  "source_split": "train",
+  "seed": 42,
+  "created_at": "2026-07-20T08:50:45.193586+00:00",
+  "checksum": "6512fc0f62ac143c9c6500e996f1add5b6033bc632b3adf9ec5fab4f60ace869",
+  "conversations": [
+    {
+      "record_id": "Double_AAP/2016/page_96.pdf",
+      "turns": [
+        {
+          "question": "what is the net change in the balance of allowance for doubtful accounts receivable during 2015?",
+          "gold_answer": 2857.0,
+          "gold_program": "subtract(16152, 13295)"
+        },
+        {
+          "question": "what percentage change does this represent?",
+          "gold_answer": 0.21489,
+          "gold_program": "subtract(16152, 13295), divide(#0, 13295)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Double_AAPL/2012/page_24.pdf",
+      "turns": [
+        {
+          "question": "what was the change in the performance price of the apple inc . from 2007 to 2012?",
+          "gold_answer": 337.0,
+          "gold_program": "subtract(437, 100)"
+        },
+        {
+          "question": "and how much did this change represent in relation to that performance price in 2007?",
+          "gold_answer": 3.37,
+          "gold_program": "subtract(437, 100), divide(#0, 100)"
+        },
+        {
+          "question": "in that same period, what was that change for the s&p 500?",
+          "gold_answer": 5.0,
+          "gold_program": "subtract(105, const_100)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Double_AAPL/2012/page_36.pdf",
+      "turns": [
+        {
+          "question": "what was the change in the net sales from 2011 to 2012?",
+          "gold_answer": 48259.0,
+          "gold_program": "subtract(156508, 108249)"
+        },
+        {
+          "question": "and what were those net sales in 2011?",
+          "gold_answer": 108249.0,
+          "gold_program": "108249"
+        },
+        {
+          "question": "what percentage, then, did that change represent in relation to this 2011 amount?",
+          "gold_answer": 0.44581,
+          "gold_program": "subtract(156508, 108249), divide(#0, 108249)"
+        },
+        {
+          "question": "and in that same period, what was the variation in the gross margin percentage?",
+          "gold_answer": 1.1,
+          "gold_program": "subtract(40.5, 39.4)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Double_ADI/2009/page_49.pdf",
+      "turns": [
+        {
+          "question": "how much would the change in libor basis points represent in relation to the current basis points in 2009?",
+          "gold_answer": 1.0,
+          "gold_program": "divide(100, 100)"
+        },
+        {
+          "question": "and what would have been the increase in interest expense due to this change?",
+          "gold_answer": 3.8,
+          "gold_program": "3.8"
+        },
+        {
+          "question": "considering, then, this increase and how much, in basis points, it represented in relation to the current interest expense, what can be concluded to have been this current interest expense?",
+          "gold_answer": 3.8,
+          "gold_program": "divide(100, 100), divide(3.8, #0)"
+        },
+        {
+          "question": "in that same year, what was the final libor rate?",
+          "gold_answer": 0.0234,
+          "gold_program": "2.34%"
+        },
+        {
+          "question": "and what amount from this rate was of the original three-month libor rate?",
+          "gold_answer": 0.0029,
+          "gold_program": "subtract(2.34%, 2.05%)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Double_AES/2011/page_131.pdf",
+      "turns": [
+        {
+          "question": "what is the company's total coal capacity in gross mw?",
+          "gold_answer": 1215.0,
+          "gold_program": "add(670, 545)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 1
+    },
+    {
+      "record_id": "Double_AMT/2010/page_118.pdf",
+      "turns": [
+        {
+          "question": "what percentage of total future minimum rental payments under non-cancellable was due in 2015?",
+          "gold_answer": 0.06211,
+          "gold_program": "divide(238035, 3832573)"
+        },
+        {
+          "question": "what is the total amount of future minimum rental payments in the next 24 months?",
+          "gold_answer": 512546.0,
+          "gold_program": "add(257971, 254575)"
+        },
+        {
+          "question": "so what portion does this make up out of the total future minimum rental payments?",
+          "gold_answer": 0.13373,
+          "gold_program": "add(257971, 254575), divide(#0, 3832573)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Double_AON/2018/page_84.pdf",
+      "turns": [
+        {
+          "question": "what was the difference in the effective tax rate and the statutory rate for international operations in 2018?",
+          "gold_answer": -0.073,
+          "gold_program": "subtract(11.7%, 19.0%)"
+        },
+        {
+          "question": "and the difference in the statutory tax rate and the effective tax rate for international operations in 2018?",
+          "gold_answer": 0.172,
+          "gold_program": "subtract(36.5%, 19.3%)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Double_AWK/2015/page_112.pdf",
+      "turns": [
+        {
+          "question": "what was the total of removal costs in 2015?",
+          "gold_answer": 311.0,
+          "gold_program": "311"
+        },
+        {
+          "question": "and what was it in 2014?",
+          "gold_answer": 301.0,
+          "gold_program": "301"
+        },
+        {
+          "question": "what was, then, the change over the year?",
+          "gold_answer": 10.0,
+          "gold_program": "subtract(311, 301)"
+        },
+        {
+          "question": "and what is this change as a portion of the 2014 total?",
+          "gold_answer": 0.03322,
+          "gold_program": "subtract(311, 301), divide(#0, 301)"
+        },
+        {
+          "question": "and in that year of 2015, what amount from the additional costs from the california state coastal conservancy was awk expected to collect?",
+          "gold_answer": 8.0,
+          "gold_program": "8"
+        },
+        {
+          "question": "what was the total of those additional costs?",
+          "gold_answer": 34.0,
+          "gold_program": "34"
+        },
+        {
+          "question": "what portion, then, of this total did that amount represent?",
+          "gold_answer": 0.23529,
+          "gold_program": "divide(8, 34)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 7
+    },
+    {
+      "record_id": "Double_AWK/2017/page_128.pdf",
+      "turns": [
+        {
+          "question": "what is the sum of allowance for other funds used during construction and allowance for borrowed funds used during construction in 2016?",
+          "gold_answer": 21.0,
+          "gold_program": "add(15, const_6)"
+        },
+        {
+          "question": "how about the allowance for other funds used during construction in 2016?",
+          "gold_answer": 15.0,
+          "gold_program": "15"
+        },
+        {
+          "question": "and allowance for borrowed funds used during construction?",
+          "gold_answer": 6.0,
+          "gold_program": "6"
+        },
+        {
+          "question": "what is the total of these accounts?",
+          "gold_answer": 21.0,
+          "gold_program": "add(15, 6)"
+        },
+        {
+          "question": "what portion is related to allowance for borrowed funds used during construction?",
+          "gold_answer": 0.28571,
+          "gold_program": "add(15, 6), divide(6, #0)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Double_BDX/2019/page_86.pdf",
+      "turns": [
+        {
+          "question": "in the year of 2017, how much did the pension service cost represent in relation to the interest one?",
+          "gold_answer": 1.80328,
+          "gold_program": "divide(110, 61)"
+        },
+        {
+          "question": "and for that year plus the two subsequent ones, what was the total net pension cost, in millions?",
+          "gold_answer": 410.0,
+          "gold_program": "add(135, 137), add(#0, 138)"
+        },
+        {
+          "question": "and what was the average cost between the three years, also in millions?",
+          "gold_answer": 136.66667,
+          "gold_program": "add(135, 137), add(#0, 138), divide(#1, const_3)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Double_C/2009/page_141.pdf",
+      "turns": [
+        {
+          "question": "what was the change in estimate in 2009?",
+          "gold_answer": 493.0,
+          "gold_program": "493"
+        },
+        {
+          "question": "and what was it in 2008?",
+          "gold_answer": 59.0,
+          "gold_program": "59"
+        },
+        {
+          "question": "how much, then, did the 2009 change represent in relation to this 2008 one?",
+          "gold_answer": 8.35593,
+          "gold_program": "divide(493, 59)"
+        },
+        {
+          "question": "and in that same two year period, what was the variation of the additions for new sales of the repurchase reserve?",
+          "gold_answer": 10.0,
+          "gold_program": "subtract(33, 23)"
+        },
+        {
+          "question": "and what were those additions in 2008?",
+          "gold_answer": 23.0,
+          "gold_program": "23"
+        },
+        {
+          "question": "what percentage, then, does that change represent in relation to this 2008 amount?",
+          "gold_answer": 0.43478,
+          "gold_program": "subtract(33, 23), divide(#0, 23)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 6
+    },
+    {
+      "record_id": "Double_CDNS/2007/page_30.pdf",
+      "turns": [
+        {
+          "question": "what was the fluctuation of the value of the cadence design system from 2006 to 2007?",
+          "gold_answer": -7.22,
+          "gold_program": "subtract(139.82, 147.04)"
+        },
+        {
+          "question": "and what was that fluctuation as a portion of the value of that stock in 2006?",
+          "gold_answer": -0.0491,
+          "gold_program": "subtract(139.82, 147.04), divide(#0, 147.04)"
+        },
+        {
+          "question": "in that same period, what was that fluctuation for the s&p500?",
+          "gold_answer": 9.53,
+          "gold_program": "subtract(182.87, 173.34)"
+        },
+        {
+          "question": "and how much did this fluctuation represent in relation to the 2006 value of this stock?",
+          "gold_answer": 0.05498,
+          "gold_program": "subtract(182.87, 173.34), divide(#0, 173.34)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Double_CME/2012/page_73.pdf",
+      "turns": [
+        {
+          "question": "in 2012, what was the total combined amount of the fair value and the cost basis for the the bm&fbovespa s.a .?",
+          "gold_answer": 953.5,
+          "gold_program": "add(690.6, 262.9)"
+        },
+        {
+          "question": "and what was the difference between that fair value and the cost basis for the bolsa mexicana de valores s.a.b . de c.v .?",
+          "gold_answer": 12.0,
+          "gold_program": "subtract(29.3, 17.3)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Double_DISH/2015/page_142.pdf",
+      "turns": [
+        {
+          "question": "as of december 31, 2015 what amount from the future minimum lease payments under the capital lease obligations was due after 2020?",
+          "gold_answer": 64000.0,
+          "gold_program": "64000"
+        },
+        {
+          "question": "and what was the total of those payments?",
+          "gold_answer": 390719.0,
+          "gold_program": "390719"
+        },
+        {
+          "question": "what percentage, then, of this total did that amount represent?",
+          "gold_answer": 0.1638,
+          "gold_program": "divide(64000, 390719)"
+        },
+        {
+          "question": "and what percentage did the amount of payments due in the year of 2020 represent?",
+          "gold_answer": 0.12285,
+          "gold_program": "divide(48000, 390719)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Double_ECL/2017/page_57.pdf",
+      "turns": [
+        {
+          "question": "what percentage of the one-time transition tax is due in less than one year?",
+          "gold_answer": 0.08125,
+          "gold_program": "divide(13, 160)"
+        },
+        {
+          "question": "in 2017, what percentage of the balance of cash and cash equivalents on hand is held out of the us?",
+          "gold_answer": 0.71564,
+          "gold_program": "divide(151, 211)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Double_ETR/2004/page_216.pdf",
+      "turns": [
+        {
+          "question": "in 2004, what was the net issuance of long-term debt?",
+          "gold_answer": 98.0,
+          "gold_program": "98.0"
+        },
+        {
+          "question": "and what was the decrease in net cash used by financing activities?",
+          "gold_answer": 404.4,
+          "gold_program": "404.4"
+        },
+        {
+          "question": "how much, then, is that net issuance as a percentage of this decrease?",
+          "gold_answer": 0.24233,
+          "gold_program": "divide(98.0, 404.4)"
+        },
+        {
+          "question": "in that same year, what was the payment for waterford lease obligation?",
+          "gold_answer": 35.4,
+          "gold_program": "35.4"
+        },
+        {
+          "question": "and what was it in 2003?",
+          "gold_answer": 14.8,
+          "gold_program": "14.8"
+        },
+        {
+          "question": "what was, then, the change over the year?",
+          "gold_answer": 20.6,
+          "gold_program": "subtract(35.4, 14.8)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 6
+    },
+    {
+      "record_id": "Double_ETR/2016/page_342.pdf",
+      "turns": [
+        {
+          "question": "what is the change in net revenue from 2015 to 2016 for entergy louisiana?",
+          "gold_answer": 29.6,
+          "gold_program": "subtract(2438.4, 2408.8)"
+        },
+        {
+          "question": "what is the net revenue in 2015?",
+          "gold_answer": 2408.8,
+          "gold_program": "2408.8"
+        },
+        {
+          "question": "what growth rate does this rerpesent?",
+          "gold_answer": 0.01229,
+          "gold_program": "subtract(2438.4, 2408.8), divide(#0, 2408.8)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Double_IPG/2007/page_97.pdf",
+      "turns": [
+        {
+          "question": "in 2008, what amount from the rent obligations will be paid-off through sublease rental income?",
+          "gold_answer": 40.9,
+          "gold_program": "40.9"
+        },
+        {
+          "question": "and what is the total of those rent obligations?",
+          "gold_answer": 323.9,
+          "gold_program": "323.9"
+        },
+        {
+          "question": "what portion, then, of this total does that amount represent?",
+          "gold_answer": 0.12627,
+          "gold_program": "divide(40.9, 323.9)"
+        },
+        {
+          "question": "and considering the values for all years, what becomes this ratio, or portion?",
+          "gold_answer": 0.08583,
+          "gold_program": "divide(188.4, 2195.1)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Double_JPM/2014/page_293.pdf",
+      "turns": [
+        {
+          "question": "what was the amount of the repurchase liability at end of period for 2012?",
+          "gold_answer": 2811.0,
+          "gold_program": "2811"
+        },
+        {
+          "question": "and in that same year, what was the total of the make-whole settlements?",
+          "gold_answer": 524.0,
+          "gold_program": "524"
+        },
+        {
+          "question": "what became, then, that liability with this total of settlements?",
+          "gold_answer": 3335.0,
+          "gold_program": "add(2811, 524)"
+        },
+        {
+          "question": "and was this sum two years later, in 2014?",
+          "gold_answer": 64.0,
+          "gold_program": "add(53, 11)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Double_L/2016/page_62.pdf",
+      "turns": [
+        {
+          "question": "from 2011 to 2016, what was the change in the value of the s&p 500 index?",
+          "gold_answer": 98.18,
+          "gold_program": "subtract(198.18, 100.0)"
+        },
+        {
+          "question": "and what is this change as a portion of that value in 2011?",
+          "gold_answer": 0.9818,
+          "gold_program": "subtract(198.18, 100.0), divide(#0, const_100)"
+        },
+        {
+          "question": "and only from 2011 to 2012, what was the change in the value of that stock?",
+          "gold_answer": 16.0,
+          "gold_program": "subtract(116.00, const_100)"
+        },
+        {
+          "question": "how much did this change represent in relation to the 2011 value?",
+          "gold_answer": 0.16,
+          "gold_program": "subtract(116.00, const_100), divide(#0, const_100)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Double_NKE/2015/page_37.pdf",
+      "turns": [
+        {
+          "question": "what portion of total contractual obligations is related to endorsement contracts in 2017?",
+          "gold_answer": 0.58423,
+          "gold_program": "divide(919, 1573)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 1
+    },
+    {
+      "record_id": "Double_PKG/2011/page_14.pdf",
+      "turns": [
+        {
+          "question": "what is the total number of containerboard mills and corrugated manufacturing operations?",
+          "gold_answer": 48.0,
+          "gold_program": "add(const_4, 44)"
+        },
+        {
+          "question": "is the valdosta mill acreage greater than the ounce mill acres, considering the leased cutting rights to approx. 88,000 acres of timberland?",
+          "gold_answer": "yes",
+          "gold_program": "greater(77000, 11000)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Double_PPG/2012/page_47.pdf",
+      "turns": [
+        {
+          "question": "as of december 31, 2012, what was the remaining amount the company had in its restrictive covenant regarding debt to total capitalization?",
+          "gold_answer": 0.18,
+          "gold_program": "subtract(60%, 42%)"
+        },
+        {
+          "question": "in this same year, what was the amount of the outstanding letters of credit and surety bonds, in millions?",
+          "gold_answer": 119.0,
+          "gold_program": "119"
+        },
+        {
+          "question": "and what was that for the guarantees outstanding?",
+          "gold_answer": 96.0,
+          "gold_program": "96"
+        },
+        {
+          "question": "what was, then, the full amount of both categories, in millions of dollars?",
+          "gold_answer": 215.0,
+          "gold_program": "add(119, 96)"
+        },
+        {
+          "question": "and how much is that in dollars?",
+          "gold_answer": 215000000.0,
+          "gold_program": "add(119, 96), multiply(#0, const_1000000)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Double_SLB/2003/page_57.pdf",
+      "turns": [
+        {
+          "question": "what percentage of the shares outstanding did the the acquisition of technoguide account for?",
+          "gold_answer": 0.00231,
+          "gold_program": "divide(1347485, 582173115)"
+        },
+        {
+          "question": "and during this same period, what was the total amount of shares issued to directors?",
+          "gold_answer": 11800.0,
+          "gold_program": "add(4800, 3500), add(#0, 3500)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Double_STT/2014/page_69.pdf",
+      "turns": [
+        {
+          "question": "what was the average long-term debt in 2014, in billions?",
+          "gold_answer": 9.31,
+          "gold_program": "9.31"
+        },
+        {
+          "question": "and what was it in 2013, also in billions?",
+          "gold_answer": 8.42,
+          "gold_program": "8.42"
+        },
+        {
+          "question": "by how much, then, did it increase over the year, in billions?",
+          "gold_answer": 0.89,
+          "gold_program": "subtract(9.31, 8.42)"
+        },
+        {
+          "question": "and what is that in millions?",
+          "gold_answer": 890.0,
+          "gold_program": "subtract(9.31, 8.42), multiply(#0, const_1000)"
+        },
+        {
+          "question": "in that same period, what was the variation in the average total short-duration advances?",
+          "gold_answer": 118.0,
+          "gold_program": "subtract(3867, 3749)"
+        },
+        {
+          "question": "and what is this variation as a percent of those advances in 2013?",
+          "gold_answer": 0.03148,
+          "gold_program": "subtract(3867, 3749), divide(#0, 3749)"
+        }
+      ],
+      "has_type2_question": true,
+      "num_turns": 6
+    },
+    {
+      "record_id": "Single_ADI/2011/page_74.pdf-1",
+      "turns": [
+        {
+          "question": "what was the change in the total amount of proceeds received by the company from exercise of options from 2010 to 2011?",
+          "gold_answer": 1.3,
+          "gold_program": "subtract(217.4, 216.1)"
+        },
+        {
+          "question": "and how much does this change represent in relation to that total amount in 2010?",
+          "gold_answer": 0.00602,
+          "gold_program": "subtract(217.4, 216.1), divide(#0, 216.1)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_ADI/2016/page_79.pdf-2",
+      "turns": [
+        {
+          "question": "what was the change in the total grant-date fair value of shares vested from 2015 to 2016?",
+          "gold_answer": -2.8,
+          "gold_program": "subtract(62.8, 65.6)"
+        },
+        {
+          "question": "and how much does this change represent in relation to that fair value in 2015, in percentage?",
+          "gold_answer": -0.04268,
+          "gold_program": "subtract(62.8, 65.6), divide(#0, 65.6)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_AMT/2007/page_99.pdf-3",
+      "turns": [
+        {
+          "question": "what was the change in the total amount of accrued income tax-related interest and penalties included in other long-term liabilities during 2007?",
+          "gold_answer": -2.5,
+          "gold_program": "subtract(30.7, 33.2)"
+        },
+        {
+          "question": "and how much does that change represent in relation to that total amount in the beginning of the year, in percentage?",
+          "gold_answer": -0.0753,
+          "gold_program": "subtract(30.7, 33.2), divide(#0, 33.2)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_AMT/2010/page_111.pdf-2",
+      "turns": [
+        {
+          "question": "what was the total value of federal operating loss carryforwards?",
+          "gold_answer": 1197607.0,
+          "gold_program": "1197607"
+        },
+        {
+          "question": "what was the total value of state operating loss carryforwards?",
+          "gold_answer": 1188003.0,
+          "gold_program": "1188003"
+        },
+        {
+          "question": "what is the sum of federal and state operating loss carryforwards?",
+          "gold_answer": 2385610.0,
+          "gold_program": "add(1197607, 1188003)"
+        },
+        {
+          "question": "what is the sum of federal, state, and foreign operating loss carryforwards?",
+          "gold_answer": 2484034.0,
+          "gold_program": "add(1197607, 1188003), add(#0, 98424)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_AMT/2012/page_111.pdf-4",
+      "turns": [
+        {
+          "question": "what was the sum of prepaid income and value added tax and other consumption tax receivables in 2011?",
+          "gold_answer": 112660.0,
+          "gold_program": "add(31384, 81276)"
+        },
+        {
+          "question": "what then is the percent of tax related assets over the total balance at the end of 2011?",
+          "gold_answer": 0.45015,
+          "gold_program": "add(31384, 81276), divide(#0, 250273)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_AMT/2012/page_123.pdf-4",
+      "turns": [
+        {
+          "question": "what was the total aggregate purchase price of assets?",
+          "gold_answer": 182.0,
+          "gold_program": "182.0"
+        },
+        {
+          "question": "what is that value time 1000000?",
+          "gold_answer": 182000000.0,
+          "gold_program": "multiply(182.0, const_1000000)"
+        },
+        {
+          "question": "what was the number of sites purchased?",
+          "gold_answer": 2126.0,
+          "gold_program": "2126"
+        },
+        {
+          "question": "what is the value of total purchase price by the number of sites?",
+          "gold_answer": 85606.77328,
+          "gold_program": "multiply(182.0, const_1000000), divide(#0, 2126)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_AON/2010/page_61.pdf-2",
+      "turns": [
+        {
+          "question": "what was the change in long-term rate of return on plan assets increase of us plans?",
+          "gold_answer": 14.0,
+          "gold_program": "14"
+        },
+        {
+          "question": "and what was it for the uk plans?",
+          "gold_answer": 35.0,
+          "gold_program": "35"
+        },
+        {
+          "question": "what was, then, the total long-term rate of return on plan assets increase for both of those countries?",
+          "gold_answer": 49.0,
+          "gold_program": "add(14, 35)"
+        },
+        {
+          "question": "and what was the long-term rate of return on plan assets increase for the netherlands plans?",
+          "gold_answer": 5.0,
+          "gold_program": "5"
+        },
+        {
+          "question": "including the netherlands, what would then be the total long-term rate of return on plan assets increase for the three countries?",
+          "gold_answer": 54.0,
+          "gold_program": "add(14, 35), add(#0, 5)"
+        },
+        {
+          "question": "and including the canada plans, what would then be the total?",
+          "gold_answer": 56.0,
+          "gold_program": "add(14, 35), add(#0, 5), add(#1, 2)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 6
+    },
+    {
+      "record_id": "Single_APD/2015/page_100.pdf-1",
+      "turns": [
+        {
+          "question": "what were the projected benefit payments for the us in the years of 2021 to 2025?",
+          "gold_answer": 917.9,
+          "gold_program": "917.9"
+        },
+        {
+          "question": "what was, then, the annual average of those benefit payments?",
+          "gold_answer": 183.58,
+          "gold_program": "divide(917.9, const_5)"
+        },
+        {
+          "question": "and what was the annual average of the projected benefit payments for international in that same period?",
+          "gold_answer": 66.46,
+          "gold_program": "divide(917.9, const_5), divide(332.3, const_5)"
+        },
+        {
+          "question": "what is, then, the difference between the us annual average and the international annual average, in that period?",
+          "gold_answer": 117.12,
+          "gold_program": "divide(917.9, const_5), divide(332.3, const_5), subtract(#0, #1)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_APTV/2016/page_47.pdf-2",
+      "turns": [
+        {
+          "question": "what was the value of delphi automotive plc in the year of 2016?",
+          "gold_answer": 331.43,
+          "gold_program": "331.43"
+        },
+        {
+          "question": "and what was the difference between that value in 2016 and the one in 2011?",
+          "gold_answer": 231.43,
+          "gold_program": "subtract(331.43, const_100)"
+        },
+        {
+          "question": "how much does that difference represent in relation to the value of delphi automotive plc in 2011?",
+          "gold_answer": 2.3143,
+          "gold_program": "subtract(331.43, const_100), divide(#0, const_100)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_AWK/2012/page_118.pdf-3",
+      "turns": [
+        {
+          "question": "what was the difference in the balance between 1/1/10 and 12/31/12?",
+          "gold_answer": -6101.0,
+          "gold_program": "subtract(19520, 25621)"
+        },
+        {
+          "question": "and as a percentage of the original value?",
+          "gold_answer": -0.23812,
+          "gold_program": "subtract(19520, 25621), divide(#0, 25621)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_AWK/2017/page_136.pdf-1",
+      "turns": [
+        {
+          "question": "what is the change in the balance of total regulatory liabilities from 2016 to 2017?",
+          "gold_answer": 1261.0,
+          "gold_program": "subtract(1664, 403)"
+        },
+        {
+          "question": "what is the balance of total regulatory liabilities in 2017?",
+          "gold_answer": 403.0,
+          "gold_program": "403"
+        },
+        {
+          "question": "what growth rate does this represent?",
+          "gold_answer": 3.12903,
+          "gold_program": "subtract(1664, 403), divide(#0, 403)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_BKR/2017/page_47.pdf-4",
+      "turns": [
+        {
+          "question": "what was the value of brent oil prices in 2017?",
+          "gold_answer": 54.12,
+          "gold_program": "54.12"
+        },
+        {
+          "question": "what was the value in 2016?",
+          "gold_answer": 43.64,
+          "gold_program": "43.64"
+        },
+        {
+          "question": "what is the net change in value?",
+          "gold_answer": 10.48,
+          "gold_program": "subtract(54.12, 43.64)"
+        },
+        {
+          "question": "what was the 2016 value?",
+          "gold_answer": 43.64,
+          "gold_program": "43.64"
+        },
+        {
+          "question": "what is the percent change?",
+          "gold_answer": 0.24015,
+          "gold_program": "subtract(54.12, 43.64), divide(#0, 43.64)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_BLK/2017/page_87.pdf-3",
+      "turns": [
+        {
+          "question": "what was the change in revenue related technology and risk management from 2016 to 2017?",
+          "gold_answer": 82.0,
+          "gold_program": "subtract(677, 595)"
+        },
+        {
+          "question": "what is that over the 2016 value?",
+          "gold_answer": 0.13782,
+          "gold_program": "subtract(677, 595), divide(#0, 595)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_CB/2010/page_212.pdf-3",
+      "turns": [
+        {
+          "question": "what is the direct amount for 2010?",
+          "gold_answer": 15780.0,
+          "gold_program": "15780"
+        },
+        {
+          "question": "what about in 2009?",
+          "gold_answer": 15415.0,
+          "gold_program": "15415"
+        },
+        {
+          "question": "what is the net change in direct amount from 2009 to 2010?",
+          "gold_answer": 365.0,
+          "gold_program": "subtract(15780, 15415)"
+        },
+        {
+          "question": "what is the direct amount for 2009?",
+          "gold_answer": 15415.0,
+          "gold_program": "15415"
+        },
+        {
+          "question": "what growth rate does this represent?",
+          "gold_answer": 0.02368,
+          "gold_program": "subtract(15780, 15415), divide(#0, 15415)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_CDW/2013/page_103.pdf-1",
+      "turns": [
+        {
+          "question": "what was the number of forfeited shares as of december 2013?",
+          "gold_answer": 5931.0,
+          "gold_program": "5931"
+        },
+        {
+          "question": "and what was that of vested shares?",
+          "gold_answer": 1200544.0,
+          "gold_program": "1200544"
+        },
+        {
+          "question": "if the forfeited shares became vested, what would then be the total sum of vested shares?",
+          "gold_answer": 1206475.0,
+          "gold_program": "add(5931, 1200544)"
+        },
+        {
+          "question": "what percentage would that sum represent in relation to the total number of shares?",
+          "gold_answer": 0.31762,
+          "gold_program": "add(5931, 1200544), divide(#0, 3798508)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_CE/2009/page_121.pdf-4",
+      "turns": [
+        {
+          "question": "what was the combined total number of vested units and granted ones?",
+          "gold_answer": 341.0,
+          "gold_program": "add(420, -79)"
+        },
+        {
+          "question": "and what is the total of forfeited ones?",
+          "gold_answer": -114.0,
+          "gold_program": "-114"
+        },
+        {
+          "question": "what was, then, the combined total of vested, granted and forfeited units, in thousands?",
+          "gold_answer": 227.0,
+          "gold_program": "add(420, -79), add(#0, -114)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_CE/2014/page_32.pdf-4",
+      "turns": [
+        {
+          "question": "what was the total number of shares purchased in december of 2014?",
+          "gold_answer": 199796.0,
+          "gold_program": "199796"
+        },
+        {
+          "question": "and what was the average price paid for each of those shares?",
+          "gold_answer": 60.78,
+          "gold_program": "60.78"
+        },
+        {
+          "question": "what was, then, the total amount spent in the purchase of those shares?",
+          "gold_answer": 12143600.88,
+          "gold_program": "multiply(199796, 60.78)"
+        },
+        {
+          "question": "and how much is that in millions?",
+          "gold_answer": 12.1436,
+          "gold_program": "multiply(199796, 60.78), divide(#0, const_1000000)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_CE/2017/page_20.pdf-3",
+      "turns": [
+        {
+          "question": "what is the r&d expense from 2016 to 2017?",
+          "gold_answer": 150.0,
+          "gold_program": "add(72, 78)"
+        },
+        {
+          "question": "what us the r&d expense in 2015?",
+          "gold_answer": 119.0,
+          "gold_program": "119"
+        },
+        {
+          "question": "what is the total for three years?",
+          "gold_answer": 269.0,
+          "gold_program": "add(72, 78), add(#0, 119)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_CME/2012/page_103.pdf-4",
+      "turns": [
+        {
+          "question": "what was the balance of non-controlling interests at the end of 2011?",
+          "gold_answer": 70.3,
+          "gold_program": "70.3"
+        },
+        {
+          "question": "what was the balance of non-controlling interests at the end of 2010?",
+          "gold_answer": 68.1,
+          "gold_program": "68.1"
+        },
+        {
+          "question": "what was the net change?",
+          "gold_answer": 2.2,
+          "gold_program": "subtract(70.3, 68.1)"
+        },
+        {
+          "question": "what was the balance of non-controlling interests at the end of 2010?",
+          "gold_answer": 68.1,
+          "gold_program": "68.1"
+        },
+        {
+          "question": "what was the percent change?",
+          "gold_answer": 0.03231,
+          "gold_program": "subtract(70.3, 68.1), divide(#0, 68.1)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_DVN/2011/page_26.pdf-1",
+      "turns": [
+        {
+          "question": "what was the average share price in november?",
+          "gold_answer": 66.38,
+          "gold_program": "66.38"
+        },
+        {
+          "question": "what was the average share price in october?",
+          "gold_answer": 58.52,
+          "gold_program": "58.52"
+        },
+        {
+          "question": "what is the net difference?",
+          "gold_answer": 7.86,
+          "gold_program": "subtract(66.38, 58.52)"
+        },
+        {
+          "question": "what is the october price?",
+          "gold_answer": 58.52,
+          "gold_program": "58.52"
+        },
+        {
+          "question": "what is the net change in price divided by the october price?",
+          "gold_answer": 0.13431,
+          "gold_program": "subtract(66.38, 58.52), divide(#0, 58.52)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_EMN/2018/page_90.pdf-1",
+      "turns": [
+        {
+          "question": "what is the sum of 2017 and 2018 compensation expense recognized?",
+          "gold_answer": 5.0,
+          "gold_program": "add(3, 2)"
+        },
+        {
+          "question": "what is the total sum including 2016?",
+          "gold_answer": 7.0,
+          "gold_program": "add(3, 2), add(#0, 2)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_EOG/2017/page_85.pdf-1",
+      "turns": [
+        {
+          "question": "what was the interest net of capitalized interest in 2017?",
+          "gold_answer": 275305.0,
+          "gold_program": "275305"
+        },
+        {
+          "question": "what was the interest net of capitalized interest in 2016?",
+          "gold_answer": 252030.0,
+          "gold_program": "252030"
+        },
+        {
+          "question": "what is the ratio of 2017 over 2016?",
+          "gold_answer": 1.09235,
+          "gold_program": "divide(275305, 252030)"
+        },
+        {
+          "question": "what is that value less 1?",
+          "gold_answer": 0.09235,
+          "gold_program": "divide(275305, 252030), subtract(#0, const_1)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_ETR/2008/page_356.pdf-4",
+      "turns": [
+        {
+          "question": "what is the number of electric consumers in 2007?",
+          "gold_answer": 132000.0,
+          "gold_program": "132000"
+        },
+        {
+          "question": "what about in 2006?",
+          "gold_answer": 95000.0,
+          "gold_program": "95000"
+        },
+        {
+          "question": "what is the increase in the number of electric consumers?",
+          "gold_answer": 37000.0,
+          "gold_program": "subtract(132000, 95000)"
+        },
+        {
+          "question": "what percentage increase does this represent?",
+          "gold_answer": 0.38947,
+          "gold_program": "subtract(132000, 95000), divide(#0, 95000)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_ETR/2011/page_358.pdf-1",
+      "turns": [
+        {
+          "question": "what was the net change in value of net revenues from 2010 to 2011?",
+          "gold_answer": -25.9,
+          "gold_program": "subtract(247.0, 272.9)"
+        },
+        {
+          "question": "what was the value in 2010?",
+          "gold_answer": 272.9,
+          "gold_program": "272.9"
+        },
+        {
+          "question": "what was the percent change?",
+          "gold_answer": -0.09491,
+          "gold_program": "subtract(247.0, 272.9), divide(#0, 272.9)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_ETR/2015/page_133.pdf-4",
+      "turns": [
+        {
+          "question": "what was the principal payment in 2020, in millions?",
+          "gold_answer": 32.8,
+          "gold_program": "32.8"
+        },
+        {
+          "question": "and how much would it be in thousands of dollars?",
+          "gold_answer": 32800.0,
+          "gold_program": "multiply(32.8, const_1000)"
+        },
+        {
+          "question": "how much, then, does the principal payment in 2020, in thousands of dollars, represent in relation to the total senior secured transition bonds?",
+          "gold_answer": 0.09954,
+          "gold_program": "multiply(32.8, const_1000), divide(#0, 329500)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_FTV/2017/page_45.pdf-1",
+      "turns": [
+        {
+          "question": "what were sales in 2016?",
+          "gold_answer": 6224.3,
+          "gold_program": "6224.3"
+        },
+        {
+          "question": "what were sales in 2015?",
+          "gold_answer": 6178.8,
+          "gold_program": "6178.8"
+        },
+        {
+          "question": "what was the change in sales?",
+          "gold_answer": 45.5,
+          "gold_program": "subtract(6224.3, 6178.8)"
+        },
+        {
+          "question": "what was the percent change?",
+          "gold_answer": 0.00736,
+          "gold_program": "subtract(6224.3, 6178.8), divide(#0, 6178.8)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_GPN/2016/page_83.pdf-3",
+      "turns": [
+        {
+          "question": "what was the income tax benefit for 2016?",
+          "gold_answer": 9879.0,
+          "gold_program": "9879"
+        },
+        {
+          "question": "and for 2014?",
+          "gold_answer": 7126.0,
+          "gold_program": "7126"
+        },
+        {
+          "question": "so what was the difference between these two values?",
+          "gold_answer": 2753.0,
+          "gold_program": "subtract(9879, 7126)"
+        },
+        {
+          "question": "and the percentage growth during this time?",
+          "gold_answer": 0.38633,
+          "gold_program": "subtract(9879, 7126), divide(#0, 7126)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_GS/2014/page_44.pdf-1",
+      "turns": [
+        {
+          "question": "what was the net change in pre-tax earnings for the institutional client services segment from 2012 to 2013?",
+          "gold_answer": -1705.0,
+          "gold_program": "subtract(3929, 5634)"
+        },
+        {
+          "question": "what was the percent change?",
+          "gold_answer": -0.30263,
+          "gold_program": "subtract(3929, 5634), divide(#0, 5634)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_GS/2018/page_175.pdf-2",
+      "turns": [
+        {
+          "question": "what was the balance of lending commitments held for investment in 2018?",
+          "gold_answer": 120997.0,
+          "gold_program": "120997"
+        },
+        {
+          "question": "what was the balance in 2017?",
+          "gold_answer": 124504.0,
+          "gold_program": "124504"
+        },
+        {
+          "question": "what is the change in value during 2018?",
+          "gold_answer": -3507.0,
+          "gold_program": "subtract(120997, 124504)"
+        },
+        {
+          "question": "what is the percent change?",
+          "gold_answer": -0.02817,
+          "gold_program": "subtract(120997, 124504), divide(#0, 124504)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_HFC/2017/page_103.pdf-4",
+      "turns": [
+        {
+          "question": "what were the storage costs in 2017, in millions?",
+          "gold_answer": 140.5,
+          "gold_program": "140.5"
+        },
+        {
+          "question": "and what were they in 2016, also in millions?",
+          "gold_answer": 135.1,
+          "gold_program": "135.1"
+        },
+        {
+          "question": "what was, then, in millions, the total storage costs in the two years combined?",
+          "gold_answer": 275.6,
+          "gold_program": "add(140.5, 135.1)"
+        },
+        {
+          "question": "including 2015, what then becomes that total?",
+          "gold_answer": 413.3,
+          "gold_program": "add(140.5, 135.1), add(137.7, #0)"
+        },
+        {
+          "question": "and what were the average storage costs between the three years, in millions?",
+          "gold_answer": 137.76667,
+          "gold_program": "add(140.5, 135.1), add(137.7, #0), divide(#1, const_3)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_HII/2018/page_64.pdf-2",
+      "turns": [
+        {
+          "question": "what was the net change in value of operating income for technical solutions segment from 2017 and 2018?",
+          "gold_answer": 11.0,
+          "gold_program": "subtract(32, 21)"
+        },
+        {
+          "question": "what was the value of operating income for technical solutions segment in 2017?",
+          "gold_answer": 21.0,
+          "gold_program": "21"
+        },
+        {
+          "question": "what was the percent change?",
+          "gold_answer": 0.52381,
+          "gold_program": "subtract(32, 21), divide(#0, 21)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_IP/2013/page_64.pdf-1",
+      "turns": [
+        {
+          "question": "what is 2 times 1000?",
+          "gold_answer": 2000.0,
+          "gold_program": "multiply(const_2, const_1000)"
+        },
+        {
+          "question": "what is that divided by 2013 sales?",
+          "gold_answer": 0.58224,
+          "gold_program": "multiply(const_2, const_1000), divide(#0, 3435)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_IPG/2018/page_39.pdf-1",
+      "turns": [
+        {
+          "question": "what was the difference in net cash provided by operating activities between 2016 and 2017?",
+          "gold_answer": 1394.6,
+          "gold_program": "add(512.8, 881.8)"
+        },
+        {
+          "question": "and this value for 2018?",
+          "gold_answer": 565.1,
+          "gold_program": "565.1"
+        },
+        {
+          "question": "so what was the total value for all three years?",
+          "gold_answer": 1959.7,
+          "gold_program": "add(512.8, 881.8), add(#0, 565.1)"
+        },
+        {
+          "question": "and the average during this time?",
+          "gold_answer": 653.23333,
+          "gold_program": "add(512.8, 881.8), add(#0, 565.1), divide(#1, const_3)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_JPM/2009/page_183.pdf-1",
+      "turns": [
+        {
+          "question": "what was the value of netting adjustment 2013 cash collateral received/paid?",
+          "gold_answer": 65468.0,
+          "gold_program": "65468"
+        },
+        {
+          "question": "what is that value time 1000000?",
+          "gold_answer": 65468000000.0,
+          "gold_program": "multiply(65468, const_1000000)"
+        },
+        {
+          "question": "what was product of liquid securities collateral by 1000000?",
+          "gold_answer": 15500000.0,
+          "gold_program": "multiply(65468, const_1000000), multiply(15.5, const_1000000)"
+        },
+        {
+          "question": "what is that value times 1000?",
+          "gold_answer": 15500000000.0,
+          "gold_program": "multiply(65468, const_1000000), multiply(15.5, const_1000000), multiply(#1, const_1000)"
+        },
+        {
+          "question": "what is the sum of that value and the total netting adjustments?",
+          "gold_answer": 80968000000.0,
+          "gold_program": "multiply(65468, const_1000000), multiply(15.5, const_1000000), multiply(#1, const_1000), add(#2, #0)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_JPM/2013/page_158.pdf-3",
+      "turns": [
+        {
+          "question": "what is the value of estimated tier 1 common under basel iii rules?",
+          "gold_answer": 151202.0,
+          "gold_program": "151202"
+        },
+        {
+          "question": "what is the tier 1 common ratio as of 2013?",
+          "gold_answer": 0.094,
+          "gold_program": "9.4%"
+        },
+        {
+          "question": "what is the quotient of the value over the ratio?",
+          "gold_answer": 1608531.91489,
+          "gold_program": "divide(151202, 9.4%)"
+        },
+        {
+          "question": "what is that quotient multiplied by the 6.5% equity standard?",
+          "gold_answer": 104554.57447,
+          "gold_program": "divide(151202, 9.4%), multiply(#0, 6.5%)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_KIM/2009/page_25.pdf-1",
+      "turns": [
+        {
+          "question": "what was the income tax benefit in 2009?",
+          "gold_answer": 22.5,
+          "gold_program": "22.5"
+        },
+        {
+          "question": "and the value of noncontrolling interests?",
+          "gold_answer": 1.2,
+          "gold_program": "1.2"
+        },
+        {
+          "question": "combined, what is the total value of these two?",
+          "gold_answer": 23.7,
+          "gold_program": "add(22.5, 1.2)"
+        },
+        {
+          "question": "and including total impairment charges?",
+          "gold_answer": 198.8,
+          "gold_program": "add(22.5, 1.2), add(#0, 175.1)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_LKQ/2007/page_76.pdf-1",
+      "turns": [
+        {
+          "question": "what is the difference in rental expense between 2005 and 2006?",
+          "gold_answer": 6.4,
+          "gold_program": "subtract(18.6, 12.2)"
+        },
+        {
+          "question": "and the specific value for 2005?",
+          "gold_answer": 12.2,
+          "gold_program": "12.2"
+        },
+        {
+          "question": "so what was the percentage change during this time?",
+          "gold_answer": 0.52459,
+          "gold_program": "subtract(18.6, 12.2), divide(#0, 12.2)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_LLY/2008/page_43.pdf-1",
+      "turns": [
+        {
+          "question": "how many years are between 2023 and 2008?",
+          "gold_answer": 15.0,
+          "gold_program": "subtract(2023, 2008)"
+        },
+        {
+          "question": "what is the value of developed product technology?",
+          "gold_answer": 1057.9,
+          "gold_program": "1057.9"
+        },
+        {
+          "question": "what is that value divided by the number of years?",
+          "gold_answer": 70.52667,
+          "gold_program": "subtract(2023, 2008), divide(1057.9, #0)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_LMT/2006/page_39.pdf-1",
+      "turns": [
+        {
+          "question": "what was the total of net earnings in 2006?",
+          "gold_answer": 2529.0,
+          "gold_program": "2529"
+        },
+        {
+          "question": "and what was it in 2005?",
+          "gold_answer": 1825.0,
+          "gold_program": "1825"
+        },
+        {
+          "question": "what was, then, the change in net earnings over the year?",
+          "gold_answer": 704.0,
+          "gold_program": "subtract(2529, 1825)"
+        },
+        {
+          "question": "and how much does that change represent in relation to the 2015 total of net earnings, in percentage?",
+          "gold_answer": 0.38575,
+          "gold_program": "subtract(2529, 1825), divide(#0, 1825)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_LMT/2012/page_81.pdf-4",
+      "turns": [
+        {
+          "question": "what is the net change in value of total long-term debt from 2011 to 2012?",
+          "gold_answer": 234.0,
+          "gold_program": "subtract(7200, 6966)"
+        },
+        {
+          "question": "what is that divided by the 2011 value?",
+          "gold_answer": 0.03359,
+          "gold_program": "subtract(7200, 6966), divide(#0, 6966)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_LMT/2015/page_52.pdf-4",
+      "turns": [
+        {
+          "question": "what was the operating profit in 2015?",
+          "gold_answer": 1681.0,
+          "gold_program": "1681"
+        },
+        {
+          "question": "what was the operating profit in 2014?",
+          "gold_answer": 1649.0,
+          "gold_program": "1649"
+        },
+        {
+          "question": "what is the sum for 2014 and 2015?",
+          "gold_answer": 3330.0,
+          "gold_program": "add(1681, 1649)"
+        },
+        {
+          "question": "what is the operating profit in 2103?",
+          "gold_answer": 1612.0,
+          "gold_program": "1612"
+        },
+        {
+          "question": "what is the total sum?",
+          "gold_answer": 4942.0,
+          "gold_program": "add(1681, 1649), add(#0, 1612)"
+        },
+        {
+          "question": "what is the total sum divided by 3?",
+          "gold_answer": 1647.33333,
+          "gold_program": "add(1681, 1649), add(#0, 1612), divide(#1, const_3)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 6
+    },
+    {
+      "record_id": "Single_MMM/2007/page_37.pdf-1",
+      "turns": [
+        {
+          "question": "what was the change in the net income from 2006 to 2007?",
+          "gold_answer": 245.0,
+          "gold_program": "subtract(4096, 3851)"
+        },
+        {
+          "question": "and how much does this change represent in relation to the net income in 2006, in percentage?",
+          "gold_answer": 0.06362,
+          "gold_program": "subtract(4096, 3851), divide(#0, 3851)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_MO/2017/page_10.pdf-4",
+      "turns": [
+        {
+          "question": "what is the net change in the weight of smokeless products in operating income from 2015 to 2016?",
+          "gold_answer": 0.3,
+          "gold_program": "subtract(13.1, 12.8)"
+        },
+        {
+          "question": "what is that change over the 2015 value?",
+          "gold_answer": 0.02344,
+          "gold_program": "subtract(13.1, 12.8), divide(#0, 12.8)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_MRO/2009/page_57.pdf-1",
+      "turns": [
+        {
+          "question": "what was the net change in value of the average price of the wti crude oil benchmark from 2008 to 2009?",
+          "gold_answer": -37.66,
+          "gold_program": "subtract(62.09, 99.75)"
+        },
+        {
+          "question": "what was the value in 2009?",
+          "gold_answer": 99.75,
+          "gold_program": "99.75"
+        },
+        {
+          "question": "what was the percent decrease?",
+          "gold_answer": -0.37754,
+          "gold_program": "subtract(62.09, 99.75), divide(#0, 99.75)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_MRO/2011/page_38.pdf-1",
+      "turns": [
+        {
+          "question": "what was the price of wti crude oil in 2011?",
+          "gold_answer": 95.11,
+          "gold_program": "95.11"
+        },
+        {
+          "question": "what was the price of wti crude oil in 2009?",
+          "gold_answer": 62.09,
+          "gold_program": "62.09"
+        },
+        {
+          "question": "what is the difference between the price of wti crude oil from 2009 to 2011?",
+          "gold_answer": 33.02,
+          "gold_program": "subtract(95.11, 62.09)"
+        },
+        {
+          "question": "what was the price of wti crude oil in 2009?",
+          "gold_answer": 62.09,
+          "gold_program": "62.09"
+        },
+        {
+          "question": "what is the difference in price divided by the 2009 price of wti crude oil?",
+          "gold_answer": 0.53181,
+          "gold_program": "subtract(95.11, 62.09), divide(#0, 62.09)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_MRO/2014/page_22.pdf-2",
+      "turns": [
+        {
+          "question": "what was the change in the total of undeveloped reserves throughout 2014?",
+          "gold_answer": 101.0,
+          "gold_program": "subtract(728, 627)"
+        },
+        {
+          "question": "and how much does this change represent in relation to that total in the beginning of the year?",
+          "gold_answer": 0.13874,
+          "gold_program": "subtract(728, 627), divide(#0, 728)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_PNC/2012/page_98.pdf-3",
+      "turns": [
+        {
+          "question": "what is the sum of the value of repurchase claims in 2005 and 2006?",
+          "gold_answer": 53.0,
+          "gold_program": "add(12, 41)"
+        },
+        {
+          "question": "what is that sum including 2007?",
+          "gold_answer": 153.0,
+          "gold_program": "add(12, 41), add(#0, 100)"
+        },
+        {
+          "question": "what is the value of repurchase claims in 2008?",
+          "gold_answer": 17.0,
+          "gold_program": "17"
+        },
+        {
+          "question": "what is the total sum including 2008?",
+          "gold_answer": 170.0,
+          "gold_program": "add(12, 41), add(#0, 100), add(#1, 17)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 4
+    },
+    {
+      "record_id": "Single_RCL/2011/page_16.pdf-4",
+      "turns": [
+        {
+          "question": "what were the number of berths in 2011?",
+          "gold_answer": 155000.0,
+          "gold_program": "155000"
+        },
+        {
+          "question": "what were the number of berths in 2007?",
+          "gold_answer": 100000.0,
+          "gold_program": "100000"
+        },
+        {
+          "question": "what is the net change in berths?",
+          "gold_answer": 55000.0,
+          "gold_program": "subtract(155000, 100000)"
+        },
+        {
+          "question": "what is the percent change?",
+          "gold_answer": 0.55,
+          "gold_program": "subtract(155000, 100000), divide(#0, 100000)"
+        },
+        {
+          "question": "what is that as a percentage?",
+          "gold_answer": 55.0,
+          "gold_program": "subtract(155000, 100000), divide(#0, 100000), multiply(#1, const_100)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_RE/2006/page_39.pdf-2",
+      "turns": [
+        {
+          "question": "what is the total pre-tax catastrophe losses of 2006 and 2005?",
+          "gold_answer": 1773.6,
+          "gold_program": "add(287.9, 1485.7)"
+        },
+        {
+          "question": "what is the pre-tax catastrophe losses of 2004?",
+          "gold_answer": 390.0,
+          "gold_program": "390.0"
+        },
+        {
+          "question": "then what is the total pre-tax catastrophe losses if we also include 2004?",
+          "gold_answer": 2163.6,
+          "gold_program": "add(287.9, 1485.7), add(#0, 390.0)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_RE/2010/page_138.pdf-3",
+      "turns": [
+        {
+          "question": "what was the net change in value of unrecognized tax benefits in 2009?",
+          "gold_answer": -5356.0,
+          "gold_program": "subtract(29010, 34366)"
+        },
+        {
+          "question": "what was the value at the start of 2009?",
+          "gold_answer": 34366.0,
+          "gold_program": "34366"
+        },
+        {
+          "question": "what is the percent change?",
+          "gold_answer": -0.15585,
+          "gold_program": "subtract(29010, 34366), divide(#0, 34366)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_SNPS/2012/page_61.pdf-2",
+      "turns": [
+        {
+          "question": "what was the value of goodwill?",
+          "gold_answer": 247482.0,
+          "gold_program": "247482"
+        },
+        {
+          "question": "what was the value of intangible assets?",
+          "gold_answer": 108867.0,
+          "gold_program": "108867"
+        },
+        {
+          "question": "what is the sum?",
+          "gold_answer": 356349.0,
+          "gold_program": "add(247482, 108867)"
+        },
+        {
+          "question": "what is the value of total purchase allocation?",
+          "gold_answer": 416956.0,
+          "gold_program": "416956"
+        },
+        {
+          "question": "what is the percent of goodwill and intangible assets to the total purchase allocation?",
+          "gold_answer": 0.85464,
+          "gold_program": "add(247482, 108867), divide(#0, 416956)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_SNPS/2012/page_62.pdf-1",
+      "turns": [
+        {
+          "question": "what is the sum of goodwill and identifiable intangibles assets acquired",
+          "gold_answer": 500563.0,
+          "gold_program": "add(316263, 184300)"
+        },
+        {
+          "question": "what was the total purchase allocation?",
+          "gold_answer": 550234.0,
+          "gold_program": "550234"
+        },
+        {
+          "question": "what is the prior sum divided by the total purchase allocation?",
+          "gold_answer": 0.90973,
+          "gold_program": "add(316263, 184300), divide(#0, 550234)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 3
+    },
+    {
+      "record_id": "Single_STT/2001/page_41.pdf-3",
+      "turns": [
+        {
+          "question": "what was the number of employees in 2001?",
+          "gold_answer": 19753.0,
+          "gold_program": "19753"
+        },
+        {
+          "question": "and in 2000?",
+          "gold_answer": 17604.0,
+          "gold_program": "17604"
+        },
+        {
+          "question": "and the difference between these two years?",
+          "gold_answer": 2149.0,
+          "gold_program": "subtract(19753, 17604)"
+        },
+        {
+          "question": "and the number in 2000 again?",
+          "gold_answer": 17604.0,
+          "gold_program": "17604"
+        },
+        {
+          "question": "so what was the growth rate between these two years?",
+          "gold_answer": 0.12207,
+          "gold_program": "subtract(19753, 17604), divide(#0, 17604)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    },
+    {
+      "record_id": "Single_TFX/2017/page_48.pdf-2",
+      "turns": [
+        {
+          "question": "what is the net change in value of the s&p 500 index from 2012 to 2017?",
+          "gold_answer": 108.0,
+          "gold_program": "subtract(208, 100)"
+        },
+        {
+          "question": "what is the percent change?",
+          "gold_answer": 1.08,
+          "gold_program": "subtract(208, 100), divide(#0, 100)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 2
+    },
+    {
+      "record_id": "Single_TFX/2018/page_47.pdf-1",
+      "turns": [
+        {
+          "question": "what was the price of teleflex in 2014?",
+          "gold_answer": 124.0,
+          "gold_program": "124"
+        },
+        {
+          "question": "what was the initial investment?",
+          "gold_answer": 100.0,
+          "gold_program": "100"
+        },
+        {
+          "question": "what is the difference of the price and initial investment?",
+          "gold_answer": 24.0,
+          "gold_program": "subtract(124, 100)"
+        },
+        {
+          "question": "what was the initial investment?",
+          "gold_answer": 100.0,
+          "gold_program": "100"
+        },
+        {
+          "question": "what is the change divided by the initial investment?",
+          "gold_answer": 0.24,
+          "gold_program": "subtract(124, 100), divide(#0, 100)"
+        }
+      ],
+      "has_type2_question": false,
+      "num_turns": 5
+    }
+  ]
+}
